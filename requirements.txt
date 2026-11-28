@@ -1,0 +1,13 @@
+
+streamlit
+fastapi
+uvicorn
+requests
+pandas
+numpy
+scipy
+scikit-learn
+joblib
+lime
+shap==0.54.1
+matplotlib
