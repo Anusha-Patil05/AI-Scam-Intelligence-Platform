@@ -1,11 +1,43 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
 .venv/
 venv/
 env/
-__pycache__/
-*.py[cod]
+ENV/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+.streamlit/secrets.toml
+
+# Python build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+*.egg
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
 .DS_Store
 Thumbs.db
+
+# Other temporary files
+*.log
+tempCodeRunnerFile.py
