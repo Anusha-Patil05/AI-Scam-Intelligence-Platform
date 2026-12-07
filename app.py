@@ -30,9 +30,8 @@ BASE_DIR = Path(__file__).resolve().parent
 MODEL_DIR = BASE_DIR / "models"
 URL_MODEL_PATH = MODEL_DIR / "final_url_phishing_model.joblib"
 URL_BG_PATH = MODEL_DIR / "url_shap_background.npz"
-API_URL = "http://127.0.0.1:8000/scan"
-API_HEALTH_URL = "http://127.0.0.1:8000/"
-
+API_URL = "https://ai-scam-intelligence-backend.onrender.com/scan"
+API_HEALTH_URL = "https://ai-scam-intelligence-backend.onrender.com/"
 CHECKS = {
     "Email": {
         "api": "Email",
